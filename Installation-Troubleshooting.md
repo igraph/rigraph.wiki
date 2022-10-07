@@ -27,3 +27,17 @@ If you decide to try to compile from sources anyway, basic requirements are list
 
  - Make sure you have a compatible toolchain installed, including a Fortran compiler. On Linux, make sure you have `gfortran` installed. For Windows, see https://cran.r-project.org/bin/windows/Rtools/
  - Make sure you have the GLPK C library installed. This is not the same as the Rglpk R package. Instructions for installing libraries for Rtools4 on Windows are [here](https://cran.r-project.org/bin/windows/Rtools/), see in particular the "Using pacman" link. You will find a copyable pacman command for installing all dependencies [here](https://github.com/igraph/rigraph/#installation).
+
+
+## Cannot compile igraph from sources on Linux
+
+On Linux, the only way to install igraph is to compile it from sources. In order to do so, many sure that you have installed all of the following:
+
+ - C, C++ and Fortran compilers. On Debian-based dstros, use `sudo apt install build-essential gfortran`.
+ - Development packages for `libxml2` and `glpk`. On Debian-based distros, use `sudo apt install libxml2-dev libglpk-dev`.
+
+The most common issues while compiling igraph on Linux are detailed below.
+
+### libgfortran.so.4: cannot open shared object file: No such file or directory
+
+This problem occurs when there are multiple incompatible gfortran versions on your machine. Most commonly, one of them comes from an active Anaconda environment. Always deactivate all Anaconda environments using `conda deactivate` before installing igraph.
