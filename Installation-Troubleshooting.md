@@ -1,26 +1,10 @@
 This page details common problems encountered when trying to install igraph. If you did not find an answer to your problem here, feel free to ask for help on https://igraph.discourse.group/
 
-## Missing `glpk.h`
+## Cannot compile igraph from sources on Windows or macOS
 
-**Q:** I am trying to install igraph from CRAN with `install.packages("igraph")`, and I get an error like this:
+Do not compile igraph from sources, unless you know what you are doing! Use the binaries from CRAN instead. These can be installed using `install.packages("igraph")`.
 
-```
-In file included from feedback_arc_set.c:31:
-igraph_glpk_support.h:36:10: fatal error: glpk.h: No such file or directory
- #include <glpk.h>
-          ^~~~~~~~
-compilation terminated.
-```
-
-How do I solve this?
-
-**A:**
-
-#### On Windows and macOS, use the binary release
-
-This error occurs when: (1) trying to compile igraph from source and (2) the GLPK C library is not installed. We strongly recommend not to try to compile igraph yourself on Windows or macOS. **Use the binary releases instead.** 
-
-Usually, it takes a few days for binary releases to become available on CRAN after each new source release. During this period, `install.packages()` will give you a choice about using the latest source release or the previous binary release. Just choose to use the binary release, i.e. respond "no" to "Do you want to install from sources?"
+Usually, it takes a few days for binary releases to become available on CRAN after each new igraph source release. During this period, `install.packages()` will give you a choice about using the latest source release or the previous binary release. Just choose to use the binary release, i.e. respond "no" to "Do you want to install from sources?"
 
 ```
 > install.packages('igraph')
@@ -33,9 +17,11 @@ igraph  1.2.7  1.2.8              TRUE
 Do you want to install from sources the package which needs compilation? (Yes/no/cancel) no
 ```
 
-After a few days, the latest release will become available as a binary. Then you can upgrade.
+CRAN provides Windows and macOS binaries only for the last two minor releases of R (for example 4.2 and 4.1). Check what the latest R version is at https://www.r-project.org/ and make sure you are using it.
 
-#### Compiling from source
+Note that the pre-compiled binaries on CRAN are only compatible with the R distribution [provided by CRAN itself](https://www.r-project.org/). If you obtained R from different sources, such as Homebrew or MacPorts on macOS, you will not be able to use these, and the only way to install packages will be to compile them from sources.
+
+#### I still want to compile igraph from sources
 
 If you decide to try to compile from sources anyway, basic requirements are listed below. It is assumed that you are comfortable compiling software from sources and resolving basic issues as they arise. Otherwise, please use the binaries.
 
