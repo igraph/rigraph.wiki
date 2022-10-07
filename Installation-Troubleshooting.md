@@ -2,7 +2,7 @@ This page details common problems encountered when trying to install igraph. If 
 
 ## Cannot compile igraph from sources on Windows or macOS
 
-Do not compile igraph from sources, unless you know what you are doing! Use the binaries from CRAN instead. These can be installed using `install.packages("igraph")`.
+Do not compile igraph from sources, unless you know what you are doing! It is much more convenient to use the binaries from CRAN instead. These can be installed using `install.packages("igraph")`.
 
 Usually, it takes a few days for binary releases to become available on CRAN after each new igraph source release. During this period, `install.packages()` will give you a choice about using the latest source release or the previous binary release. Just choose to use the binary release, i.e. respond "no" to "Do you want to install from sources?"
 
