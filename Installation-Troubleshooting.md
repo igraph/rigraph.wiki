@@ -28,6 +28,9 @@ If you decide to try to compile from sources anyway, basic requirements are list
  - Make sure you have a compatible toolchain installed, including a Fortran compiler. On Linux, make sure you have `gfortran` installed. For Windows, see https://cran.r-project.org/bin/windows/Rtools/
  - Make sure you have the GLPK C library installed. This is not the same as the Rglpk R package. Instructions for installing libraries for Rtools4 on Windows are [here](https://cran.r-project.org/bin/windows/Rtools/), see in particular the "Using pacman" link. You will find a copyable pacman command for installing all dependencies [here](https://github.com/igraph/rigraph/#installation).
 
+## fatal error: glpk.h: No such file or directory
+
+This error occurs only on Windows, when trying to compile igraph from sources. Please refer to the previous section.
 
 ## Cannot compile igraph from sources on Linux
 
@@ -43,7 +46,3 @@ The most common issues while compiling igraph on Linux are detailed below.
 This problem occurs when there are multiple incompatible gfortran versions on your machine. Most commonly, one of them comes from an active Anaconda environment. Always deactivate all Anaconda environments using `conda deactivate` before installing igraph.
 
 The same problem may occur with other shared libraries as well, typically for the same reason: there are multiple incompatible versions on your system.
-
-### fatal error: glpk.h: No such file or directory
-
-Please refer to the list of prerequisites above, and ensure that GLPK is installed on your system.
