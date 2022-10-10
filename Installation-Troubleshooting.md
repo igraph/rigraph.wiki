@@ -42,6 +42,8 @@ The most common issues while compiling igraph on Linux are detailed below.
 
 This problem occurs when there are multiple incompatible gfortran versions on your machine. Most commonly, one of them comes from an active Anaconda environment. Always deactivate all Anaconda environments using `conda deactivate` before installing igraph.
 
+The same problem may occur with other shared libraries as well, typically for the same reason: there are multiple incompatible versions on your system.
+
 ### fatal error: glpk.h: No such file or directory
 
 Please refer to the list of prerequisites above, and ensure that GLPK is installed on your system.
