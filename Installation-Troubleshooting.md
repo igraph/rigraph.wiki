@@ -30,7 +30,7 @@ If you decide to try to compile from sources anyway, basic requirements are list
 
 ## fatal error: glpk.h: No such file or directory
 
-This error occurs only on Windows, when trying to compile igraph from sources. Please refer to the previous section.
+This error occurs only on Windows, when trying to compile igraph from sources. Please refer to [the previous section](#cannot-compile-igraph-from-sources-on-windows-or-macos).
 
 ## Cannot compile igraph from sources on Linux
 
