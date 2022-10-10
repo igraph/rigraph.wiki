@@ -34,7 +34,7 @@ This error occurs only on Windows, when trying to compile igraph from sources. P
 
 ## Cannot compile igraph from sources on Linux
 
-On Linux, the only way to install igraph is to compile it from sources. In order to do so, make sure that you have all the prerequisites:
+Since CRAN does not provide binary packages for Linux, igraph is usually installed from sources. In order to do so, make sure that you have all the prerequisites:
 
  - C, C++ and Fortran compilers. On Debian-based distros, use `sudo apt install build-essential gfortran`.
  - Development packages for `libxml2` and `glpk`. On Debian-based distros, use `sudo apt install libxml2-dev libglpk-dev`.
