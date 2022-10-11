@@ -49,3 +49,7 @@ This error will occur on Linux systems when igraph was compiled with GLPK suppor
 
 This may happen when a binary version of igraph is installed from https://packagemanager.rstudio.com. These binaries assume that GLPK is present on your system.
 
+## GLPK is not available, Unimplemented function call
+
+This error occurs when calling an igraph function that relies on GLPK, but igraph was compiled without GLPK support. Please refer to ["Cannot compile igraph from sources on Linux"](#cannot-compile-igraph-from-sources-on-linux) for instructions on compiling igraph with GLPK support.
+
