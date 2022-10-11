@@ -47,3 +47,5 @@ This problem occurs when there are multiple incompatible gfortran versions on yo
 
 This error will occur on Linux systems when igraph was compiled with GLPK support, but GLPK is not currently installed on the system. To resolve it, install GLPK. On Debian-based systems, simply use `sudo apt install libglpk40`.
 
+This may happen when a binary version of igraph is installed from https://packagemanager.rstudio.com. These binaries assume that GLPK is present on your system.
+
