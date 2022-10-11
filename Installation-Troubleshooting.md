@@ -46,3 +46,8 @@ The most common issues while compiling igraph on Linux are detailed below.
 This problem occurs when there are multiple incompatible gfortran versions on your machine. Most commonly, one of them comes from an active Anaconda environment. Always deactivate all Anaconda environments using `conda deactivate` before installing igraph.
 
 The same problem may occur with other shared libraries as well, typically for the same reason: there are multiple incompatible versions on your system.
+
+## libglpk.so.40: cannot open shared object file: No such file or directory
+
+This error will occur on Linux systems when igraph was compiled with GLPK support, but GLPK is not currently installed on the system. To resolve it, install GLPK. On Debian-based systems, simply use `sudo apt install libglpk40`.
+
