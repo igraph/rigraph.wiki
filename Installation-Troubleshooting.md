@@ -34,18 +34,14 @@ This error occurs only on Windows, when trying to compile igraph from sources. P
 
 ## Cannot compile igraph from sources on Linux
 
-Since CRAN does not provide binary packages for Linux, igraph is usually installed from sources. In order to do so, make sure that you have all the prerequisites:
+Since CRAN does not provide binary packages for Linux, Linux users usually need to compile igraph from sources. In order to do so, make sure that you have all the prerequisites:
 
  - C, C++ and Fortran compilers. On Debian-based distros, use `sudo apt install build-essential gfortran`.
  - Development packages for `libxml2` and `glpk`. On Debian-based distros, use `sudo apt install libxml2-dev libglpk-dev`.
 
-The most common issues while compiling igraph on Linux are detailed below.
+## libgfortran.so.4: cannot open shared object file: No such file or directory
 
-### libgfortran.so.4: cannot open shared object file: No such file or directory
-
-This problem occurs when there are multiple incompatible gfortran versions on your machine. Most commonly, one of them comes from an active Anaconda environment. Always deactivate all Anaconda environments using `conda deactivate` before installing igraph.
-
-The same problem may occur with other shared libraries as well, typically for the same reason: there are multiple incompatible versions on your system.
+This problem occurs when there are multiple incompatible gfortran versions on your machine. Most commonly, one of them comes from an active Anaconda environment. Always deactivate all Anaconda environments using `conda deactivate` before installing igraph using `install.packages()`.
 
 ## libglpk.so.40: cannot open shared object file: No such file or directory
 
