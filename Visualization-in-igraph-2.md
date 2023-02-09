@@ -22,7 +22,7 @@ The second method (coordinate matrix) is problematic because any graph modificat
 
 At the moment, layout functions simply return a coordinate matrix. Therefore, they can only communicate information about vertex placement, not edge routing. There are many graph layouts which generate both vertex coordinates and edge routing. Currently, only one is implemented in igraph, the Sugiyama layout for DAGs, but we expect more, such as hierarchical edge bundling or advanced layouts that minimize edge crossings (see e.g. https://github.com/igraph/igraph/issues/2297)
 
-Because of this limitation, `layout_with_sugiyama` cannot be used in the usual way with the `layout` graph attribute or the `layout` parameter of `plot`.
+Because of this limitation, `layout_with_sugiyama` cannot be used in the usual way with the `layout` graph attribute or the `layout` parameter of `plot`. https://github.com/igraph/rigraph/issues/496
 
 **Layout functions should be redesigned so that they can communicate both vertex placement and edge routing.**
 
