@@ -26,7 +26,7 @@ Because of this limitation, `layout_with_sugiyama` cannot be used in the usual w
 
 **Layout functions should be redesigned so that they can communicate both vertex placement and edge routing.**
 
-### No proper support for laying out components separately
+### Limited support for per-component layout
 
 Most graph layouts are designed for connected graphs. The best way to handle disconnected graphs is to layout out each connected component separately, then use a "packing layout" algorithm to merge the component layouts. Mathematica already implements this and provides several ["packing layouts"](https://reference.wolfram.com/language/ref/PackingMethod.html) for merging components back together. We can look there for inspiration.
 
