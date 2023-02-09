@@ -34,4 +34,11 @@ R/igraph is already moving in this direction with the `component_wise` argument 
 
 **There should be an easy way to specify a graph layout and a packing layout separately.**
 
+### Inspiration
+
+The following are worth looking at before designing a new layout system:
+
+ - Mathematica's layout system is free of all of the above-mentioned problems, except that it only has limited support for edge routing.
+ - OGDF and the handbook of graph drawing: https://ogdf.uos.de/. Look at these to see what the state of the art layout methods are, and design igraph's layout system to it can accommodate these in the future.
+
 
