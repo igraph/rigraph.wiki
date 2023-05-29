@@ -36,7 +36,7 @@ In this example we use MacPorts's version of Clang, named `clang-mp-16`. Replace
  - Using Apple's Clang is not recommended because it does not support LeakSanitizer.
  - Instrumentation for LeakSanitizer does not need to be enabled separately, as it is part of AddressSanitizer.
  - UndefinedSanitizer is not recommended for general use because it produces many non-useful warnings, especially with older Clang versions or with Apple Clang. It also has a significant performance impact.
- - This is appropriate place to include `ccache`, if desired (recommended).
+ - This is the appropriate place to include `ccache`, if desired (recommended).
 
 **Note:** The sanitizer options must be included here, and not in `CFLAGS`, as they are also required in the linking step.
 
