@@ -1,5 +1,7 @@
 ## Building R with sanitizers
 
+The simplest way to test R packages with sanitizers is to build R itself with sanitizers as well.
+
 ### Obtaining the sources
 
 Basic instructions for building R are here: https://github.com/wch/r-source/wiki
@@ -131,7 +133,9 @@ Install the development version of igraph as usual. No special options need to b
 
 ### Testing igraph with sanitizers
 
-After having built igraph, change the igraph source directory, and run the following in a fresh R session:
+#### Running the test suite
+
+After having built igraph, change the igraph source directory, set the envvar `TESTTHAT_PARALLEL=false` to disable parallel testing and esure that all code is run in a single R process, and run the following in a fresh R session:
 
 ```
 library(devtools)
