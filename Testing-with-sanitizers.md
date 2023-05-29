@@ -123,6 +123,8 @@ git log -1 --pretty=format:"%ad" --date=iso | cut -d' ' -f1 >> SVN-REVISION
 
 Now we are ready to run the build. For faster builds, set `export MAKEFLAGS=-j8`, then build R using `make`. 
 
+When the build is done, run `make install` to install R in the location specified by the `--prefix` option of `./configure`.
+
 ### Building igraph
 
 Add the location of the newly installed R to your path, `export PATH=$HOME/rsan:$PATH`. Start R, evaluate `.libPaths()`, and take note of the location of installed packages, in case you need to start with a clean slate later. 
