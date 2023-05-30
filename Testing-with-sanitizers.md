@@ -127,7 +127,7 @@ When the build is done, run `make install` to install R in the location specifie
 
 ### Building igraph
 
-Add the location of the newly installed R to your path, `export PATH=$HOME/rsan:$PATH`. Start R, evaluate `.libPaths()`, and take note of the location of installed packages, in case you need to start with a clean slate later. 
+Add the location of the newly installed R to your path, `export PATH=$HOME/rsan/bin:$PATH`. Start R, evaluate `.libPaths()`, and take note of the location of installed packages, in case you need to start with a clean slate later. 
 
 Before we build igraph, we must install `devtools` using `install.packages('devtools')`. This will take considerable time, but only needs to be done once. When the installation is done, quit R. At this point you may see memory leak warnings from LeakSanitizer.
 
