@@ -2,25 +2,25 @@
 
 List of length 10 with a `"class"` attribute
 
-    1. `igraph_t_idx_n`: `numeric(1)`, number of vertices
+1. `igraph_t_idx_n`: `numeric(1)`, number of vertices
 
-    1. `igraph_t_idx_directed`: `logical(1)`, is the graph directed?
+1. `igraph_t_idx_directed`: `logical(1)`, is the graph directed?
 
-    1. `igraph_t_idx_from`: `numeric()`, "from" vertex ID of each edge in order
+1. `igraph_t_idx_from`: `numeric()`, "from" vertex ID of each edge in order
 
-    1. `igraph_t_idx_to`: `numeric()`, "to" vertex ID of each edge in order
+1. `igraph_t_idx_to`: `numeric()`, "to" vertex ID of each edge in order
 
-    1. `igraph_t_idx_oi`: auxiliary indexes, `numeric()` in <= 1.4.3, `NULL` (ignored if present) in 1.5.0
+1. `igraph_t_idx_oi`: auxiliary indexes, `numeric()` in <= 1.4.3, `NULL` (ignored if present) in 1.5.0
 
-    1. `igraph_t_idx_ii`: auxiliary indexes, `numeric()` in <= 1.4.3, `NULL` (ignored if present) in 1.5.0
+1. `igraph_t_idx_ii`: auxiliary indexes, `numeric()` in <= 1.4.3, `NULL` (ignored if present) in 1.5.0
 
-    1. `igraph_t_idx_os`: auxiliary indexes, `numeric()` in <= 1.4.3, `NULL` (ignored if present) in 1.5.0
+1. `igraph_t_idx_os`: auxiliary indexes, `numeric()` in <= 1.4.3, `NULL` (ignored if present) in 1.5.0
 
-    1. `igraph_t_idx_is`: auxiliary indexes, `numeric()` in <= 1.4.3, `NULL` (ignored if present) in 1.5.0
+1. `igraph_t_idx_is`: auxiliary indexes, `numeric()` in <= 1.4.3, `NULL` (ignored if present) in 1.5.0
 
-    1. `igraph_t_idx_attr`: attribute structure
+1. `igraph_t_idx_attr`: attribute structure
 
-    1. `igraph_t_idx_env`: environment, gains a new entry `"igraph"` in 1.5.0
+1. `igraph_t_idx_env`: environment, gains a new entry `"igraph"` in 1.5.0
 
 ## Requirements
 
